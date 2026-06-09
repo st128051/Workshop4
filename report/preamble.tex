@@ -1,0 +1,41 @@
+\usepackage{geometry}
+\usepackage{amsmath,bm}
+\usepackage{amssymb}
+\usepackage{float}
+\usepackage{graphicx}
+\usepackage[dvipsnames]{xcolor}
+\usepackage[utf8]{inputenc}
+\usepackage[T2A]{fontenc}
+\usepackage[english,russian]{babel}
+\usepackage{latexsym}
+\usepackage{hhline}
+\usepackage{multirow}
+\usepackage{vmargin,indentfirst}
+\setmarginsrb{20mm}{15mm}{15mm}{15mm}{0mm}{0mm}{0mm}{10mm}
+\usepackage[multiple]{footmisc}
+\usepackage{hyperref}
+\usepackage{pdflscape}
+\usepackage[labelsep=period]{caption}
+\usepackage{subcaption}
+\usepackage{enumitem}
+\usepackage{datetime}
+\newdateformat{yeardate}{\THEYEAR}
+\usepackage{booktabs}
+\usepackage{csvsimple}
+\usepackage{longtable}
+\usepackage{siunitx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc}
+\sisetup{
+  output-decimal-marker = {,},
+  group-separator = {\,}
+}
+
+\pagestyle{plain}
+
+\renewcommand{\emptyset}{\varnothing}
+\def\contentsname{Содержание}
+
+% команда для переноса строки внутри ячейки таблицы
+\newcommand{\specialcell}[2][l]{%
+  \begin{tabular}[#1]{@{}l@{}}#2\end{tabular}}
